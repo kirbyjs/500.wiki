@@ -13,6 +13,7 @@ Below is just a quick sketch for the design of the data related to playing the g
 {
 	"gameId": "id", //pk
 	"connectionIds": ["id1", "id2", "id3", "id4"],
+	"expiration": 0, // expiration ttl in epoch seconds
 	"bidType": "type",
 	"scores": [40, -480]
 }
