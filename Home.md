@@ -12,7 +12,7 @@ Below is just a quick sketch for the design of the data related to playing the g
 ``` js
 {
 	"gameId": "id", //pk
-	"connectionIds: ["id1", "id2", "id3", "id4"],
+	"connectionIds": ["id1", "id2", "id3", "id4"],
 	"bidType": "type",
 	"scores": [40, -480]
 }
